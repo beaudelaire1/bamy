@@ -85,7 +85,7 @@ orderly-set==5.5.0
 packaging==24.2
 pandas==2.3.3
 parso==0.8.3
-pillow==12.0.0
+pillow==12.1.1
 platformdirs==4.1.0
 pluggy==1.6.0
 priority==2.0.0
