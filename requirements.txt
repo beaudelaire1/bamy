@@ -76,7 +76,7 @@ kombu==5.5.4
 loguru==0.7.3
 lxml==6.0.0
 markdown-it-py==4.0.0
-marshmallow==4.0.1
+marshmallow==4.1.2
 marshmallow-union==0.1.15.post1
 mdurl==0.1.2
 numpy==2.2.2
